@@ -1,0 +1,13 @@
+# Local env
+.env
+
+# macOS
+.DS_Store
+
+# Node / tooling (just in case)
+node_modules/
+dist/
+build/
+.tmp/
+.cache/
+
